@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Curs gratuit de meditație Sri Chinmoy în Oradea. În fiecare marți, la ora 18:00, la Madal Cafe.">
+  <meta name="theme-color" content="#eaf3fc">
+  <title>Meditație în Oradea | Sri Chinmoy</title>
+  <style>
+    :root {
+      --bg: #eaf3fc;
+      --ink: #202b3a;
+      --muted: #647184;
+      --blue: #2f5f91;
+      --blue-dark: #244e7b;
+      --pale: #e0ebfa;
+      --card: rgba(255,255,255,.82);
+      --line: rgba(67,100,140,.13);
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font-family: var(--sans); line-height: 1.65; font-size: 16px;
+    }
+    a { color: var(--blue); }
+    .page { width: min(100% - 36px, 760px); margin: 0 auto; padding: 42px 0 110px; }
+    .hero { max-width: 620px; margin: 0 auto; }
+    .eyebrow { color: var(--muted); font-size: .82rem; letter-spacing: .12em; text-transform: uppercase; }
+    h1, h2, h3, blockquote { font-family: var(--serif); font-weight: 400; }
+    h1 { font-size: clamp(2.5rem, 7vw, 4.1rem); line-height: 1.08; margin: 12px 0 14px; letter-spacing: -.035em; }
+    h2 { font-size: clamp(1.8rem, 5vw, 2.45rem); line-height: 1.16; margin: 0 0 18px; }
+    h3 { font-size: 1.55rem; margin: 0 0 8px; }
+    p { margin: 0 0 14px; }
+    .lead { font-size: 1.08rem; color: #46566b; max-width: 590px; }
+    .hero-art { display: flex; justify-content: flex-end; height: 66px; margin: 8px 0 0; opacity: .58; }
+    .hero-art svg { width: 220px; max-width: 60%; }
+    .intro-label { margin-top: 24px; }
+    .details { margin-top: 24px; color: #48566a; }
+    .details strong { color: var(--ink); font-weight: 600; }
+    .notice { display: inline-block; margin-top: 12px; padding: 7px 12px; border-radius: 6px; background: #e0eafa; color: #244e7b; font-size: .76rem; font-weight: 700; letter-spacing: .035em; }
+    .quote {
+      margin: 38px 0 58px; padding: 25px 27px; border: 1px solid var(--line);
+      border-radius: 18px; background: rgba(220,232,247,.72);
+    }
+    blockquote { font-size: clamp(1.35rem, 4vw, 1.8rem); line-height: 1.38; margin: 0 0 12px; }
+    .quote cite { color: var(--muted); font-style: normal; font-size: .9rem; }
+    section { margin: 0 0 58px; }
+    .section-intro { color: #536176; max-width: 630px; }
+    .card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 19px;
+      padding: 25px; box-shadow: 0 8px 28px rgba(48,75,110,.055);
+    }
+    .instructor { display: flex; align-items: center; gap: 16px; }
+    .avatar {
+      width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center;
+      background: #e2edfb; color: var(--blue); font-family: var(--serif); font-size: 1.55rem;
+      flex: 0 0 auto;
+    }
+    .small-label { color: var(--blue); text-transform: uppercase; letter-spacing: .13em; font-size: .7rem; font-weight: 700; }
+    .instructor h3 { margin: 1px 0 0; }
+    .schedule-row { display: flex; align-items: center; gap: 12px; margin-top: 12px; padding: 12px 15px; border-radius: 30px; background: #e5eefb; }
+    .schedule-row span:first-child { font-size: 1.1rem; }
+    .map-frame { width: 100%; height: 290px; border: 0; border-radius: 14px; margin-top: 18px; background: #e5eefb; }
+    .button {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 48px; padding: 12px 22px; border-radius: 10px; border: 0;
+      background: var(--blue); color: #fff; text-decoration: none; font-weight: 650;
+      transition: background .2s, transform .2s;
+    }
+    .button:hover { background: var(--blue-dark); transform: translateY(-1px); }
+    .button.secondary { background: #e2ecf9; color: var(--blue-dark); }
+    .form-note { font-size: .93rem; color: var(--muted); }
+    .privacy { font-size: .88rem; color: var(--muted); }
+    footer { border-top: 1px solid var(--line); padding-top: 22px; color: var(--muted); font-size: .85rem; }
+    .sticky {
+      position: fixed; z-index: 10; bottom: 0; left: 0; right: 0; display: flex;
+      justify-content: center; align-items: center; gap: 18px; padding: 12px 18px;
+      background: rgba(255,255,255,.94); border-top: 1px solid var(--line);
+      backdrop-filter: blur(12px);
+    }
+    .sticky span { color: #5d6a7c; font-size: .78rem; line-height: 1.3; }
+    @media (max-width: 560px) {
+      .page { width: min(100% - 32px, 760px); padding-top: 30px; }
+      .quote { margin: 30px 0 48px; padding: 21px; }
+      .card { padding: 21px; }
+      .map-frame { height: 250px; }
+      .sticky { gap: 10px; padding: 10px 12px; }
+      .sticky span { max-width: 42%; font-size: .7rem; }
+      .sticky .button { min-height: 44px; padding: 10px 14px; font-size: .88rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="hero">
+      <div class="eyebrow">Sri Chinmoy • Oradea</div>
+      <h1>Călătorie interioară</h1>
+      <p class="lead">Centrul de meditație Sri Chinmoy vă invită la un curs gratuit de meditație în Oradea.</p>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 260 75" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M7 59 C35 13 54 16 70 56 C83 20 105 8 119 56 C137 18 153 15 168 56 C188 23 211 22 229 55 C238 42 247 37 255 40" stroke="#9bb9e7" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M18 65 C58 46 86 69 119 61 C154 52 190 70 239 58" stroke="#9bb9e7" stroke-width="1.5" stroke-linecap="round"/>
+          <circle cx="70" cy="17" r="4" stroke="#9bb9e7" stroke-width="1.5"/><circle cx="168" cy="16" r="4" stroke="#9bb9e7" stroke-width="1.5"/>
+        </svg>
+      </div>
+      <div class="eyebrow intro-label">Curs de meditație în Oradea</div>
+      <h2>Descoperiți pacea interioară</h2>
+      <p class="lead">Puteți învăța tehnici de meditație pe care să le practicați acasă, inspirate de învățăturile lui Sri Chinmoy.</p>
+      <div class="details">
+        <p><strong>În fiecare marți, la ora 18:00</strong></p>
+        <p><strong>Madal Cafe</strong><br>Calea Republicii 3–5, Oradea, România</p>
+        <span class="notice">PARTICIPAREA ESTE GRATUITĂ • ÎNSCRIERE PREALABILĂ</span>
+      </div>
+    </div>
+
+    <div class="quote">
+      <blockquote>„Nu există nimic mai important decât pacea. Și numai meditația ne poate dărui această pace.”</blockquote>
+      <cite>— Sri Chinmoy</cite>
+    </div>
+
+    <section>
+      <h2>Despre curs</h2>
+      <p class="section-intro">În cadrul întâlnirilor veți descoperi tehnici simple de meditație și exerciții care vă pot ajuta să cultivați liniștea minții, bucuria și pacea interioară.</p>
+      <p class="section-intro">Cursul este deschis tuturor, inclusiv celor care nu au mai meditat. Tehnicile prezentate pot fi practicate și acasă.</p>
+    </section>
+
+    <section>
+      <h2>Instructor</h2>
+      <div class="card instructor">
+        <div class="avatar" aria-hidden="true">T</div>
+        <div>
+          <div class="small-label">Instructor</div>
+          <h3>Tamás</h3>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Programul cursurilor</h2>
+      <div class="card">
+        <div class="small-label">Întâlnire săptămânală</div>
+        <h3>Meditație și muzică</h3>
+        <div class="schedule-row"><span aria-hidden="true">▦</span><span>În fiecare marți • 18:00</span></div>
+        <div class="schedule-row"><span aria-hidden="true">☕</span><span>Madal Cafe • Oradea</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Locul desfășurării</h2>
+      <div class="card">
+        <h3>Madal Cafe</h3>
+        <p>Calea Republicii 3–5, Oradea, România</p>
+        <a class="button secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Madal+Cafe+Oradea" target="_blank" rel="noopener">Vezi locația pe hartă ↗</a>
+        <iframe class="map-frame" title="Harta Madal Cafe din Oradea" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Madal%20Cafe%20Oradea&amp;output=embed"></iframe>
+      </div>
+    </section>
+
+    <section id="inscriere">
+      <h2>Înscriere gratuită</h2>
+      <div class="card">
+        <p>Vă rugăm să completați formularul pentru a vă rezerva locul la curs.</p>
+        <p class="form-note">Apăsați butonul de mai jos pentru a deschide formularul de înscriere.</p>
+        <!-- Înlocuiți # cu linkul formularului Google Forms după ce îl creați. -->
+        <a class="button" id="registration-link" href="#"
+           onclick="if(this.getAttribute('href')==='#'){alert('Formularul de înscriere nu a fost încă configurat.'); return false;}">
+          Înscrie-te gratuit
+        </a>
+        <p class="privacy" style="margin-top:16px;">Prin trimiterea formularului, datele vor fi folosite numai pentru gestionarea înscrierii și comunicarea informațiilor despre curs, conform politicii de confidențialitate.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Politica de confidențialitate</h2>
+      <p class="privacy">Datele furnizate prin formularul de înscriere (nume, adresă de e-mail și număr de telefon) vor fi utilizate numai pentru gestionarea participării la curs și pentru comunicări legate de acesta. Datele nu trebuie publicate pe acest site. Înainte de publicare, organizatorul trebuie să completeze datele de contact ale persoanei responsabile și să verifice temeiul legal, perioada de păstrare și modalitatea de exercitare a drepturilor GDPR.</p>
+      <p class="privacy">Pentru întrebări privind datele personale, vă rugăm să contactați organizatorul folosind datele de contact comunicate la înscriere.</p>
+    </section>
+
+    <footer>
+      <p>Sri Chinmoy Meditation • Oradea, România</p>
+      <p>Participarea la curs este gratuită. Vă așteptăm cu drag!</p>
+    </footer>
+  </main>
+
+  <div class="sticky">
+    <span>În fiecare marți<br>18:00 • Madal Cafe</span>
+    <a class="button" href="#inscriere">Rezervă-ți locul gratuit</a>
+  </div>
+</body>
+</html>
